@@ -1,0 +1,19 @@
+# Segredos e variáveis locais
+.env
+.env.*
+!.env.example
+.dev.vars
+wrangler.toml.local
+
+# Dependências e artefactos
+node_modules/
+.wrangler/
+.cache/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# Ficheiros de editor
+.vscode/
+.idea/
